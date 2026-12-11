@@ -25,6 +25,8 @@ It is based on the accessible conversation thread. Exact user instructions and k
 10. [08 — Archival work session: assistant outputs and repository actions](./08-archival-work-session-assistant-outputs-2026-11-08.md)
 11. [09 — Complete sequence reconstruction, verbatim extracts, and recovery audit](./09-complete-sequence-reconstruction-and-recovery-2026-11-08.md)
 
+12. [10 — Monthly integrity audit and historical-claim correction — 11 December 2026](./10-monthly-integrity-audit-2026-12-11.md)
+
 ## Evidence conventions
 
 - **User-stated:** exact instructions supplied by the user.
