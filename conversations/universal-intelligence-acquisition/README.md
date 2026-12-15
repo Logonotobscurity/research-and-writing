@@ -16,7 +16,7 @@ The system is broader than TikTok, market scanning, or ordinary web search. It s
 
 ## Current status and boundaries
 
-This workstream records a specification, an operating method and one bounded desk-research pilot. It does **not** claim that a production collector, database, agent runtime, source connector, repository synchroniser, or external action service has been deployed.
+This workstream records a specification, an operating method and one bounded desk-research pilot with a second-pass verification addendum. It does **not** claim that a production collector, database, agent runtime, source connector, repository synchroniser, or external action service has been deployed.
 
 The existing Git repository is the durable source of truth for this design. The first implementation is intentionally Markdown + Git. No database or autonomous multi-agent runtime is required to validate the method.
 
@@ -36,6 +36,7 @@ Omi was used as a source of prior conversations and durable memory. The Omi conn
 - [10 — Automation baseline and monitoring plan](10-automation-baseline.md)
 - [11 — First pilot: Pan-African AI and agentic-systems landscape](11-pilot-2026-12-15-pan-african-ai-landscape.md)
 - [12 — Pilot evidence ledger](12-pilot-evidence-ledger.md)
+- [13 — Second-pass verification addendum](13-second-pass-verification-addendum.md)
 
 ## Operating principles
 
