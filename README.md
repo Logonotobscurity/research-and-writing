@@ -28,6 +28,12 @@ A cross-conversation synthesis of the major themes and workstreams discussed acr
 
 This folder includes a phase map, thematic documents, a portfolio register, and an evidence/maintenance protocol. It complements rather than replaces the focused research-led-systems-builder folder.
 
+### Universal Intelligence Acquisition and OSINT-informed research
+
+`conversations/universal-intelligence-acquisition/`
+
+A general-purpose LOG_ON intelligence acquisition workstream: requirements, collection planning, source verification, evidence and claim records, analysis, knowledge retention, monitoring, governance, agent capabilities and a reusable operating prompt. OSINT is treated as one source-acquisition method, not the full scope. The v0.1 baseline is on a review branch and is not a deployed production system.
+
 ### Identity escalation, cognitive dissonance, and attention-getting copy
 
 `conversations/identity-escalation-attention-hooks/`
